@@ -1,0 +1,201 @@
+panel,kind,group,x_pt,y_pt,value,tick_check
+Fig. 5G,bar_top,Ctrl + DMSO,372.966,307.783,152.115873,4.1e-03
+Fig. 5G,error_bar_top,Ctrl + DMSO,372.965,301.415,174.116611,4.1e-03
+Fig. 5G,error_bar_bottom,Ctrl + DMSO,372.965,314.156,130.097738,4.1e-03
+Fig. 5G,bar_top,Ctrl + Tasquinimod,388.806,311.673,138.676261,4.1e-03
+Fig. 5G,error_bar_top,Ctrl + Tasquinimod,388.807,305.52,159.934208,4.1e-03
+Fig. 5G,error_bar_bottom,Ctrl + Tasquinimod,388.807,317.826,117.418209,4.1e-03
+Fig. 5G,bar_top,ITP + DMSO,404.647,294.318,198.63609,4.1e-03
+Fig. 5G,error_bar_top,ITP + DMSO,404.647,287.026,223.82909,4.1e-03
+Fig. 5G,error_bar_bottom,ITP + DMSO,404.647,301.613,173.432442,4.1e-03
+Fig. 5G,bar_top,ITP + Tasquinimod,420.487,306.552,156.368812,4.1e-03
+Fig. 5G,error_bar_top,ITP + Tasquinimod,420.488,302.726,169.587116,4.1e-03
+Fig. 5G,error_bar_bottom,ITP + Tasquinimod,420.488,310.38,143.143339,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,372.615,312.036,137.422162,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,373.23,309.816,145.092045,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,371.67,297.846,186.447203,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,374.07,307.806,152.036428,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,373.875,307.416,153.383784,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,371.76,296.856,189.867521,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,373.29,305.196,161.053667,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,371.64,316.746,121.149613,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,372.63,312.906,134.416416,4.1e-03
+Fig. 5G,dot,Ctrl + DMSO,373.35,311.286,140.013338,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,388.14,305.646,159.498919,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,388.98,310.776,141.77537,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,387.33,310.566,142.50087,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,390.36,312.216,136.800306,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,387.54,316.236,122.91154,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,389.73,302.316,171.003796,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,387.75,309.996,144.470188,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,389.82,324.546,94.201328,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,387.63,308.766,148.719648,4.1e-03
+Fig. 5G,dot,Ctrl + Tasquinimod,387.45,315.696,124.777215,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.93,299.316,181.368496,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.06,292.686,204.274501,4.1e-03
+Fig. 5G,dot,ITP + DMSO,404.82,299.016,182.404924,4.1e-03
+Fig. 5G,dot,ITP + DMSO,404.16,296.676,190.489377,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.69,295.896,193.184195,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.66,304.206,164.473984,4.1e-03
+Fig. 5G,dot,ITP + DMSO,404.865,284.406,232.881069,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.03,289.776,214.328272,4.1e-03
+Fig. 5G,dot,ITP + DMSO,405.69,299.916,179.295535,4.1e-03
+Fig. 5G,dot,ITP + DMSO,404.52,281.166,244.074912,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,419.19,305.826,158.877063,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,419.61,311.046,140.84248,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,420.57,302.406,170.692867,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,420.75,302.526,170.278296,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,420.6,302.916,168.930835,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,421.65,303.906,165.510517,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,421.5,304.866,162.193737,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,421.365,309.336,146.750329,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,418.95,311.136,140.531551,4.1e-03
+Fig. 5G,dot,ITP + Tasquinimod,420.27,311.676,138.665876,4.1e-03
+Fig. 5K,bar_top,Ctrl + DMSO,465.241,428.012,106.781054,4.4e-03
+Fig. 5K,error_bar_top,Ctrl + DMSO,465.241,421.196,126.793626,4.4e-03
+Fig. 5K,error_bar_bottom,Ctrl + DMSO,465.241,434.831,86.759523,4.4e-03
+Fig. 5K,bar_top,Ctrl + Tasquinimod,481.988,425.749,113.425508,4.4e-03
+Fig. 5K,error_bar_top,Ctrl + Tasquinimod,481.99,416.915,139.363197,4.4e-03
+Fig. 5K,error_bar_bottom,Ctrl + Tasquinimod,481.99,434.583,87.48773,4.4e-03
+Fig. 5K,bar_top,ITP + DMSO,498.737,407.497,167.015627,4.4e-03
+Fig. 5K,error_bar_top,ITP + DMSO,498.736,397.675,195.854228,4.4e-03
+Fig. 5K,error_bar_bottom,ITP + DMSO,498.736,417.319,138.176937,4.4e-03
+Fig. 5K,bar_top,ITP + Tasquinimod,515.483,423.421,120.260818,4.4e-03
+Fig. 5K,error_bar_top,ITP + Tasquinimod,515.485,418.935,133.432166,4.4e-03
+Fig. 5K,error_bar_bottom,ITP + Tasquinimod,515.485,427.909,107.083376,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,464.22,432.561,93.424585,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,464.625,430.191,100.383189,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,464.775,417.411,137.906872,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,466.185,428.031,106.725231,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,464.715,427.656,107.826323,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,465.78,416.271,141.254099,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,463.635,425.241,114.917047,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,465.255,437.586,78.670527,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,466.275,433.461,90.78209,4.4e-03
+Fig. 5K,dot,Ctrl + DMSO,464.805,431.721,95.89092,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.575,417.126,138.743724,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.245,424.431,117.295302,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,480.975,424.131,118.176104,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,480.585,426.561,111.04134,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.935,432.291,94.217307,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,483.615,412.311,152.881132,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,482.715,423.291,120.642439,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.365,444.261,59.071968,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.05,421.581,125.663278,4.4e-03
+Fig. 5K,dot,Ctrl + Tasquinimod,481.695,431.541,96.419401,4.4e-03
+Fig. 5K,dot,ITP + DMSO,497.655,414.291,147.06757,4.4e-03
+Fig. 5K,dot,ITP + DMSO,499.875,405.291,173.492702,4.4e-03
+Fig. 5K,dot,ITP + DMSO,499.425,413.811,148.476943,4.4e-03
+Fig. 5K,dot,ITP + DMSO,498.825,410.721,157.549561,4.4e-03
+Fig. 5K,dot,ITP + DMSO,497.205,409.611,160.808707,4.4e-03
+Fig. 5K,dot,ITP + DMSO,497.265,420.831,127.865373,4.4e-03
+Fig. 5K,dot,ITP + DMSO,499.695,394.191,206.083716,4.4e-03
+Fig. 5K,dot,ITP + DMSO,500.205,401.421,184.855584,4.4e-03
+Fig. 5K,dot,ITP + DMSO,499.275,415.011,144.953646,4.4e-03
+Fig. 5K,dot,ITP + DMSO,500.205,389.781,219.032041,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,514.545,422.511,122.932703,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,515.055,428.631,104.963538,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,515.595,418.551,134.559736,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,514.455,418.701,134.119335,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,515.145,419.181,132.709962,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,516.195,420.321,129.362736,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,516.555,421.431,126.103679,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,514.875,426.711,110.600939,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,514.005,428.751,104.611217,4.4e-03
+Fig. 5K,dot,ITP + Tasquinimod,514.995,429.441,102.585283,4.4e-03
+Supplementary Fig. 1E,bar_top,Ctrl,145.736,529.933,0.803381,6.9e-07
+Supplementary Fig. 1E,error_bar_top,Ctrl,145.735,523.563,0.900001,6.9e-07
+Supplementary Fig. 1E,error_bar_bottom,Ctrl,145.735,536.748,0.700001,6.9e-07
+Supplementary Fig. 1E,bar_top,ITP,160.242,530.593,0.793375,6.9e-07
+Supplementary Fig. 1E,error_bar_top,ITP,160.241,522.244,0.920014,6.9e-07
+Supplementary Fig. 1E,error_bar_bottom,ITP,160.241,539.385,0.660008,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,146.171,537.112,0.69449,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,145.717,534.832,0.729074,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,145.376,522.482,0.916395,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,146.884,532.756,0.760566,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,146.188,532.35,0.766718,6.9e-07
+Supplementary Fig. 1E,dot,Ctrl,144.599,521.404,0.932759,6.9e-07
+Supplementary Fig. 1E,dot,ITP,159.883,525.89,0.864706,6.9e-07
+Supplementary Fig. 1E,dot,ITP,159.48,542.246,0.616615,6.9e-07
+Supplementary Fig. 1E,dot,ITP,161.284,536.766,0.699729,6.9e-07
+Supplementary Fig. 1E,dot,ITP,159.66,534.481,0.734398,6.9e-07
+Supplementary Fig. 1E,dot,ITP,160.782,518.659,0.974391,6.9e-07
+Supplementary Fig. 1E,dot,ITP,160.614,526.848,0.850169,6.9e-07
+Supplementary Fig. 1G,bar_top,Ctrl,280.003,568.414,0.831292,3.3e-06
+Supplementary Fig. 1G,error_bar_top,Ctrl,280.004,566.087,0.958006,3.3e-06
+Supplementary Fig. 1G,error_bar_bottom,Ctrl,280.004,570.739,0.704698,3.3e-06
+Supplementary Fig. 1G,bar_top,ITP,307.124,532.07,2.810531,3.3e-06
+Supplementary Fig. 1G,error_bar_top,ITP,307.126,528.874,2.984584,3.3e-06
+Supplementary Fig. 1G,error_bar_bottom,ITP,307.126,535.264,2.636604,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,276.144,573.271,0.566819,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,278.756,570.625,0.710888,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,276.434,556.836,1.461827,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,281.5,568.378,0.833236,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,282.179,567.886,0.860057,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,276.784,555.73,1.522031,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,279.115,565.383,0.99636,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,278.128,578.84,0.263504,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,276.333,574.347,0.508192,3.3e-06
+Supplementary Fig. 1G,dot,Ctrl,283.276,572.312,0.619011,3.3e-06
+Supplementary Fig. 1G,dot,ITP,306.319,522.306,3.342272,3.3e-06
+Supplementary Fig. 1G,dot,ITP,303.37,530.709,2.884697,3.3e-06
+Supplementary Fig. 1G,dot,ITP,303.18,530.078,2.91904,3.3e-06
+Supplementary Fig. 1G,dot,ITP,306.585,533.149,2.751787,3.3e-06
+Supplementary Fig. 1G,dot,ITP,308.926,539.532,2.404173,3.3e-06
+Supplementary Fig. 1G,dot,ITP,311.022,516.786,3.642913,3.3e-06
+Supplementary Fig. 1G,dot,ITP,309.043,529.409,2.955453,3.3e-06
+Supplementary Fig. 1G,dot,ITP,305.51,553.087,1.665978,3.3e-06
+Supplementary Fig. 1G,dot,ITP,310.094,527.316,3.069426,3.3e-06
+Supplementary Fig. 1G,dot,ITP,309.352,538.739,2.447384,3.3e-06
+Supplementary Fig. 1H,bar_top,Ctrl,364.249,562.194,0.958032,7.0e-05
+Supplementary Fig. 1H,error_bar_top,Ctrl,364.25,558.744,1.111871,7.0e-05
+Supplementary Fig. 1H,error_bar_bottom,Ctrl,364.25,565.642,0.804289,7.0e-05
+Supplementary Fig. 1H,bar_top,ITP,391.37,538.841,1.999342,7.0e-05
+Supplementary Fig. 1H,error_bar_top,ITP,391.371,534.277,2.202872,7.0e-05
+Supplementary Fig. 1H,error_bar_bottom,ITP,391.371,543.406,1.79581,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,363.347,569.335,0.639614,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,364.925,565.639,0.804389,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,360.952,545.202,1.71571,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,367.118,562.287,0.953857,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,366.583,561.471,0.990279,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,361.152,543.336,1.798937,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,365.117,557.754,1.155996,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,360.84,577.479,0.276431,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,363.361,570.803,0.574122,7.0e-05
+Supplementary Fig. 1H,dot,Ctrl,365.222,568.156,0.692186,7.0e-05
+Supplementary Fig. 1H,dot,ITP,389.626,524.845,2.623447,7.0e-05
+Supplementary Fig. 1H,dot,ITP,391.786,536.82,2.089479,7.0e-05
+Supplementary Fig. 1H,dot,ITP,387.547,536.16,2.118894,7.0e-05
+Supplementary Fig. 1H,dot,ITP,395.336,540.177,1.939758,7.0e-05
+Supplementary Fig. 1H,dot,ITP,388.137,549.458,1.525938,7.0e-05
+Supplementary Fig. 1H,dot,ITP,393.707,516.786,2.982808,7.0e-05
+Supplementary Fig. 1H,dot,ITP,388.657,534.725,2.182895,7.0e-05
+Supplementary Fig. 1H,dot,ITP,393.983,569.003,0.654422,7.0e-05
+Supplementary Fig. 1H,dot,ITP,388.369,532.133,2.298474,7.0e-05
+Supplementary Fig. 1H,dot,ITP,387.872,548.333,1.576077,7.0e-05
+Supplementary Fig. 1I,bar_top,Ctrl,454.381,554.3,254.46909,5.2e-04
+Supplementary Fig. 1I,error_bar_top,Ctrl,454.382,552.193,272.574734,5.2e-04
+Supplementary Fig. 1I,error_bar_bottom,Ctrl,454.382,556.404,236.383383,5.2e-04
+Supplementary Fig. 1I,bar_top,ITP,478.799,529.855,464.604326,5.2e-04
+Supplementary Fig. 1I,error_bar_top,ITP,478.798,527.183,487.575324,5.2e-04
+Supplementary Fig. 1I,error_bar_bottom,ITP,478.798,532.527,441.632278,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,452.826,558.628,217.262484,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,456.494,556.375,236.632606,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,453.715,543.903,343.845377,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,457.188,554.195,255.369965,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,457.609,553.876,258.109579,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,451.052,542.793,353.386413,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,454.587,551.59,277.765914,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,457.257,563.625,174.308013,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,454.759,559.669,208.315123,5.2e-04
+Supplementary Fig. 1I,dot,Ctrl,454.063,558.024,222.454714,5.2e-04
+Supplementary Fig. 1I,dot,ITP,482.145,521.462,536.756693,5.2e-04
+Supplementary Fig. 1I,dot,ITP,478.457,528.516,476.11842,5.2e-04
+Supplementary Fig. 1I,dot,ITP,480.099,528.239,478.494169,5.2e-04
+Supplementary Fig. 1I,dot,ITP,479.33,530.573,458.434618,5.2e-04
+Supplementary Fig. 1I,dot,ITP,475.889,536.207,410.001181,5.2e-04
+Supplementary Fig. 1I,dot,ITP,481.726,517.009,575.035219,5.2e-04
+Supplementary Fig. 1I,dot,ITP,476.939,527.43,485.448273,5.2e-04
+Supplementary Fig. 1I,dot,ITP,475.443,547.643,311.69642,5.2e-04
+Supplementary Fig. 1I,dot,ITP,477.538,525.89,498.688039,5.2e-04
+Supplementary Fig. 1I,dot,ITP,482.127,535.476,416.285006,5.2e-04

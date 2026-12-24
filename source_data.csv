@@ -1,0 +1,505 @@
+Sheet,Excel_row,Figure,Panel,Group/Condition,Sample_ID_or_Donor,Biological_Replicate_ID,Independent_Experiment_ID,Raw_Value,Unit,Figure_Caption_Reference
+Supplementary Fig.1,2,Supplementary Fig. 1,A,BBMC,Per-cell QC (pooled),rep1,scRNAseq_run1,Visualization — violin/scatter of nFeature_RNA; no numeric raw value in this panel,N/A,Supplementary Fig. 1A — QC metric: nFeature_RNA (genes/cell).
+Supplementary Fig.1,3,Supplementary Fig. 1,A,BBMC,Per-cell QC (pooled),rep1,scRNAseq_run1,Visualization — violin/scatter of nCount_RNA; no numeric raw value in this panel,N/A,Supplementary Fig. 1A — QC metric: nCount_RNA (UMIs/cell).
+Supplementary Fig.1,4,Supplementary Fig. 1,A,BBMC,Per-cell QC (pooled),rep1,scRNAseq_run1,Visualization — violin/scatter of percent.mt; no numeric raw value in this panel,N/A,Supplementary Fig. 1A — QC metric: percent.mt (% mitochondrial reads).
+Supplementary Fig.1,5,Supplementary Fig. 1,B,BM scRNA-seq (pooled),Clustree result (resolution sweep),rep1,scRNAseq_run1,Visualization — clustree (cluster tree) across resolutions; no numeric raw value in this panel,N/A,Supplementary Fig. 1B — clustree showing cluster splits/merges across Seurat resolutions (0.2–1.2).
+Supplementary Fig.1,6,Supplementary Fig. 1,C,Ctrl,BM scRNA-seq dot plot (Ctrl),rep1,scRNAseq_run1,Visualization — dot plot of fraction & mean expression; no numeric raw value in this panel,N/A,Supplementary Fig. 1C — scRNA-seq dot plot; group=Ctrl; dot size=fraction of cells expressing gene; color=scaled mean expression.
+Supplementary Fig.1,7,Supplementary Fig. 1,C,ITP,BM scRNA-seq dot plot (ITP),rep1,scRNAseq_run1,Visualization — dot plot of fraction & mean expression; no numeric raw value in this panel,N/A,Supplementary Fig. 1C — scRNA-seq dot plot; group=ITP; dot size=fraction of cells expressing gene; color=scaled mean expression.
+Supplementary Fig.1,8,Supplementary Fig. 1,D,ITP,"WB lanes: ITP1, ITP2, ITP3, ITP4, ITP5, ITP6",rep1,WB_run1,Visualization — representative blot for TLR4 with β-actin; no numeric raw value in this panel,N/A,Supplementary Fig. 1D — TLR4 (~95 kDa) and β-actin (~42 kDa); lanes ITP1–ITP6.
+Supplementary Fig.1,9,Supplementary Fig. 1,D,Ctrl,"WB lanes: Ctrl1, Ctrl2, Ctrl3, Ctrl4, Ctrl5, Ctrl6",rep1,WB_run1,Visualization — representative blot for TLR4 with β-actin; no numeric raw value in this panel,N/A,Supplementary Fig. 1D — TLR4 (~95 kDa) and β-actin (~42 kDa); lanes Ctrl1–Ctrl6.
+Supplementary Fig.1,10,Supplementary Fig. 1,E,Ctrl,Lane_1,rep1,WB_densitometry_run1,0.6945,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,11,Supplementary Fig. 1,E,Ctrl,Lane_2,rep2,WB_densitometry_run1,0.7291,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,12,Supplementary Fig. 1,E,Ctrl,Lane_3,rep3,WB_densitometry_run1,0.9164,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,13,Supplementary Fig. 1,E,Ctrl,Lane_4,rep4,WB_densitometry_run1,0.7606,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,14,Supplementary Fig. 1,E,Ctrl,Lane_5,rep5,WB_densitometry_run1,0.7667,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,15,Supplementary Fig. 1,E,Ctrl,Lane_6,rep6,WB_densitometry_run1,0.9328,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,16,Supplementary Fig. 1,E,ITP,Lane_1,rep1,WB_densitometry_run1,0.8647,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,17,Supplementary Fig. 1,E,ITP,Lane_2,rep2,WB_densitometry_run1,0.6166,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,18,Supplementary Fig. 1,E,ITP,Lane_3,rep3,WB_densitometry_run1,0.6997,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,19,Supplementary Fig. 1,E,ITP,Lane_4,rep4,WB_densitometry_run1,0.7344,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,20,Supplementary Fig. 1,E,ITP,Lane_5,rep5,WB_densitometry_run1,0.9744,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,21,Supplementary Fig. 1,E,ITP,Lane_6,rep6,WB_densitometry_run1,0.8502,a.u.,Supplementary Fig. 1E — TLR4/β-actin intensity ratio; each row is one lane; matched blot in Supplementary Fig. 1D.
+Supplementary Fig.1,22,Supplementary Fig. 1,F,Ctrl,BM scRNA-seq (pooled),rep1,scRNAseq_run1,0.74,%,Supplementary Fig. 1F — Megakaryocyte ratio (% of all BM cells); condition=Ctrl; pooled estimate.
+Supplementary Fig.1,23,Supplementary Fig. 1,F,ITP,BM scRNA-seq (pooled),rep1,scRNAseq_run1,0.67,%,Supplementary Fig. 1F — Megakaryocyte ratio (% of all BM cells); condition=ITP; pooled estimate.
+Supplementary Fig.1,24,Supplementary Fig. 1,G,Ctrl,Sample_1,rep1,qPCR_run1,0.5646,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,25,Supplementary Fig. 1,G,Ctrl,Sample_2,rep2,qPCR_run1,0.7033,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,26,Supplementary Fig. 1,G,Ctrl,Sample_3,rep3,qPCR_run1,1.4547,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,27,Supplementary Fig. 1,G,Ctrl,Sample_4,rep4,qPCR_run1,0.8296,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,28,Supplementary Fig. 1,G,Ctrl,Sample_5,rep5,qPCR_run1,0.8543,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,29,Supplementary Fig. 1,G,Ctrl,Sample_6,rep6,qPCR_run1,1.5203,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,30,Supplementary Fig. 1,G,Ctrl,Sample_7,rep7,qPCR_run1,0.9936,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,31,Supplementary Fig. 1,G,Ctrl,Sample_8,rep8,qPCR_run1,0.2687,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,32,Supplementary Fig. 1,G,Ctrl,Sample_9,rep9,qPCR_run1,0.5115,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,33,Supplementary Fig. 1,G,Ctrl,Sample_10,rep10,qPCR_run1,0.6128,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,34,Supplementary Fig. 1,G,ITP,Sample_11,rep1,qPCR_run1,3.3488,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,35,Supplementary Fig. 1,G,ITP,Sample_12,rep2,qPCR_run1,2.8907,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,36,Supplementary Fig. 1,G,ITP,Sample_13,rep3,qPCR_run1,2.9124,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,37,Supplementary Fig. 1,G,ITP,Sample_14,rep4,qPCR_run1,2.7587,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,38,Supplementary Fig. 1,G,ITP,Sample_15,rep5,qPCR_run1,2.4054,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,39,Supplementary Fig. 1,G,ITP,Sample_16,rep6,qPCR_run1,3.6471,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,40,Supplementary Fig. 1,G,ITP,Sample_17,rep7,qPCR_run1,2.9639,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,41,Supplementary Fig. 1,G,ITP,Sample_18,rep8,qPCR_run1,1.6577,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,42,Supplementary Fig. 1,G,ITP,Sample_19,rep9,qPCR_run1,3.0717,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,43,Supplementary Fig. 1,G,ITP,Sample_20,rep10,qPCR_run1,2.4494,fold vs Ctrl,Supplementary Fig. 1G — RT-qPCR of S100A8 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,44,Supplementary Fig. 1,H,Ctrl,Sample_1,rep1,qPCR_run1,0.6342,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,45,Supplementary Fig. 1,H,Ctrl,Sample_2,rep2,qPCR_run1,0.8026,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,46,Supplementary Fig. 1,H,Ctrl,Sample_3,rep3,qPCR_run1,1.7149,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,47,Supplementary Fig. 1,H,Ctrl,Sample_4,rep4,qPCR_run1,0.956,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,48,Supplementary Fig. 1,H,Ctrl,Sample_5,rep5,qPCR_run1,0.9859,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,49,Supplementary Fig. 1,H,Ctrl,Sample_6,rep6,qPCR_run1,1.7947,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,50,Supplementary Fig. 1,H,Ctrl,Sample_7,rep7,qPCR_run1,1.1551,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,51,Supplementary Fig. 1,H,Ctrl,Sample_8,rep8,qPCR_run1,0.2748,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,52,Supplementary Fig. 1,H,Ctrl,Sample_9,rep9,qPCR_run1,0.5697,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,53,Supplementary Fig. 1,H,Ctrl,Sample_10,rep10,qPCR_run1,0.6927,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,54,Supplementary Fig. 1,H,ITP,Sample_11,rep1,qPCR_run1,2.6289,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,55,Supplementary Fig. 1,H,ITP,Sample_12,rep2,qPCR_run1,2.0931,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,56,Supplementary Fig. 1,H,ITP,Sample_13,rep3,qPCR_run1,2.1185,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,57,Supplementary Fig. 1,H,ITP,Sample_14,rep4,qPCR_run1,1.9386,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,58,Supplementary Fig. 1,H,ITP,Sample_15,rep5,qPCR_run1,1.5254,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,59,Supplementary Fig. 1,H,ITP,Sample_16,rep6,qPCR_run1,2.9779,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,60,Supplementary Fig. 1,H,ITP,Sample_17,rep7,qPCR_run1,2.1787,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,61,Supplementary Fig. 1,H,ITP,Sample_18,rep8,qPCR_run1,0.6507,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,62,Supplementary Fig. 1,H,ITP,Sample_19,rep9,qPCR_run1,2.3048,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,63,Supplementary Fig. 1,H,ITP,Sample_20,rep10,qPCR_run1,1.5769,fold vs Ctrl,Supplementary Fig. 1H — RT-qPCR of S100A9 mRNA in BM; normalized to Ctrl (fold-change).
+Supplementary Fig.1,64,Supplementary Fig. 1,I,Ctrl,Sample_1,rep1,ELISA_run1,216.5836,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,65,Supplementary Fig. 1,I,Ctrl,Sample_2,rep2,ELISA_run1,236.3354,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,66,Supplementary Fig. 1,I,Ctrl,Sample_3,rep3,ELISA_run1,343.3108,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,67,Supplementary Fig. 1,I,Ctrl,Sample_4,rep4,ELISA_run1,254.3164,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,68,Supplementary Fig. 1,I,Ctrl,Sample_5,rep5,ELISA_run1,257.8314,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,69,Supplementary Fig. 1,I,Ctrl,Sample_6,rep6,ELISA_run1,352.6609,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,70,Supplementary Fig. 1,I,Ctrl,Sample_7,rep7,ELISA_run1,277.6628,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,71,Supplementary Fig. 1,I,Ctrl,Sample_8,rep8,ELISA_run1,174.4493,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,72,Supplementary Fig. 1,I,Ctrl,Sample_9,rep9,ELISA_run1,209.0262,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,73,Supplementary Fig. 1,I,Ctrl,Sample_10,rep10,ELISA_run1,223.4494,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,74,Supplementary Fig. 1,I,ITP,Sample_11,rep1,ELISA_run1,536.1081,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,75,Supplementary Fig. 1,I,ITP,Sample_12,rep2,ELISA_run1,475.5229,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,76,Supplementary Fig. 1,I,ITP,Sample_13,rep3,ELISA_run1,478.3941,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,77,Supplementary Fig. 1,I,ITP,Sample_14,rep4,ELISA_run1,458.0589,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,78,Supplementary Fig. 1,I,ITP,Sample_15,rep5,ELISA_run1,411.3355,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,79,Supplementary Fig. 1,I,ITP,Sample_16,rep6,ELISA_run1,575.5626,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,80,Supplementary Fig. 1,I,ITP,Sample_17,rep7,ELISA_run1,485.1993,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,81,Supplementary Fig. 1,I,ITP,Sample_18,rep8,ELISA_run1,312.4401,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,82,Supplementary Fig. 1,I,ITP,Sample_19,rep9,ELISA_run1,499.465,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,83,Supplementary Fig. 1,I,ITP,Sample_20,rep10,ELISA_run1,417.1573,ng/mL,Supplementary Fig. 1I — ELISA for BM S100A8/A9 (ng/mL); each row is one sample.
+Supplementary Fig.1,84,Supplementary Fig. 1,J,ITP,Patient_01,rep1,ELISA_CBC_run1,x=396.9291; y=60.3163,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,85,Supplementary Fig. 1,J,ITP,Patient_02,rep2,ELISA_CBC_run1,x=389.3716; y=66.2282,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,86,Supplementary Fig. 1,J,ITP,Patient_03,rep3,ELISA_CBC_run1,x=317.6863; y=91.1750,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,87,Supplementary Fig. 1,J,ITP,Patient_04,rep4,ELISA_CBC_run1,x=502.3584; y=57.3342,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,88,Supplementary Fig. 1,J,ITP,Patient_05,rep5,ELISA_CBC_run1,x=207.7449; y=83.1095,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,89,Supplementary Fig. 1,J,ITP,Patient_06,rep6,ELISA_CBC_run1,x=177.2509; y=87.8751,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,90,Supplementary Fig. 1,J,ITP,Patient_07,rep7,ELISA_CBC_run1,x=172.5900; y=89.9988,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,91,Supplementary Fig. 1,J,ITP,Patient_08,rep8,ELISA_CBC_run1,x=512.3530; y=48.9731,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,92,Supplementary Fig. 1,J,ITP,Patient_09,rep9,ELISA_CBC_run1,x=530.6904; y=36.3993,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,93,Supplementary Fig. 1,J,ITP,Patient_10,rep10,ELISA_CBC_run1,x=644.7050; y=37.1449,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,94,Supplementary Fig. 1,J,ITP,Patient_11,rep11,ELISA_CBC_run1,x=504.9491; y=73.6804,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,95,Supplementary Fig. 1,J,ITP,Patient_12,rep12,ELISA_CBC_run1,x=493.1085; y=62.6312,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,96,Supplementary Fig. 1,J,ITP,Patient_13,rep13,ELISA_CBC_run1,x=313.9997; y=82.3946,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,97,Supplementary Fig. 1,J,ITP,Patient_14,rep14,ELISA_CBC_run1,x=316.2117; y=77.0858,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,98,Supplementary Fig. 1,J,ITP,Patient_15,rep15,ELISA_CBC_run1,x=211.0843; y=71.8751,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,99,Supplementary Fig. 1,J,ITP,Patient_16,rep16,ELISA_CBC_run1,x=401.7222; y=88.0437,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,100,Supplementary Fig. 1,J,ITP,Patient_17,rep17,ELISA_CBC_run1,x=463.7203; y=69.4890,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,101,Supplementary Fig. 1,J,ITP,Patient_18,rep18,ELISA_CBC_run1,x=469.8167; y=45.0844,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,102,Supplementary Fig. 1,J,ITP,Patient_19,rep19,ELISA_CBC_run1,x=668.2559; y=51.4778,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,103,Supplementary Fig. 1,J,ITP,Patient_20,rep20,ELISA_CBC_run1,x=641.5308; y=37.6954,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,104,Supplementary Fig. 1,J,ITP,Patient_21,rep21,ELISA_CBC_run1,x=425.6957; y=47.9188,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,105,Supplementary Fig. 1,J,ITP,Patient_22,rep22,ELISA_CBC_run1,x=524.2054; y=47.2623,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,106,Supplementary Fig. 1,J,ITP,Patient_23,rep23,ELISA_CBC_run1,x=509.3911; y=38.9716,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,107,Supplementary Fig. 1,J,ITP,Patient_24,rep24,ELISA_CBC_run1,x=288.3688; y=66.4071,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,108,Supplementary Fig. 1,J,ITP,Patient_25,rep25,ELISA_CBC_run1,x=464.4592; y=51.6882,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,109,Supplementary Fig. 1,J,ITP,Patient_26,rep26,ELISA_CBC_run1,x=373.5220; y=45.3379,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,110,Supplementary Fig. 1,J,ITP,Patient_27,rep27,ELISA_CBC_run1,x=411.1277; y=78.4179,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,111,Supplementary Fig. 1,J,ITP,Patient_28,rep28,ELISA_CBC_run1,x=410.9930; y=69.1091,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,112,Supplementary Fig. 1,J,ITP,Patient_29,rep29,ELISA_CBC_run1,x=334.7558; y=55.4811,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,113,Supplementary Fig. 1,J,ITP,Patient_30,rep30,ELISA_CBC_run1,x=524.6275; y=68.3817,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,114,Supplementary Fig. 1,J,ITP,Patient_31,rep31,ELISA_CBC_run1,x=236.7338; y=84.6948,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,115,Supplementary Fig. 1,J,ITP,Patient_32,rep32,ELISA_CBC_run1,x=47.2131; y=80.5739,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,116,Supplementary Fig. 1,J,ITP,Patient_33,rep33,ELISA_CBC_run1,x=65.2135; y=89.8638,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,117,Supplementary Fig. 1,J,ITP,Patient_34,rep34,ELISA_CBC_run1,x=530.1204; y=60.8316,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,118,Supplementary Fig. 1,J,ITP,Patient_35,rep35,ELISA_CBC_run1,x=555.1639; y=58.0684,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,119,Supplementary Fig. 1,J,ITP,Patient_36,rep36,ELISA_CBC_run1,x=660.5466; y=53.2019,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,120,Supplementary Fig. 1,J,ITP,Patient_37,rep37,ELISA_CBC_run1,x=514.3465; y=60.7556,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,121,Supplementary Fig. 1,J,ITP,Patient_38,rep38,ELISA_CBC_run1,x=515.2728; y=50.5607,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,122,Supplementary Fig. 1,J,ITP,Patient_39,rep39,ELISA_CBC_run1,x=334.5035; y=68.9212,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,123,Supplementary Fig. 1,J,ITP,Patient_40,rep40,ELISA_CBC_run1,x=345.6385; y=65.8887,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,124,Supplementary Fig. 1,J,ITP,Patient_41,rep41,ELISA_CBC_run1,x=215.0985; y=68.8347,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,125,Supplementary Fig. 1,J,ITP,Patient_42,rep42,ELISA_CBC_run1,x=423.7610; y=61.7749,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,126,Supplementary Fig. 1,J,ITP,Patient_43,rep43,ELISA_CBC_run1,x=474.6349; y=40.1680,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,127,Supplementary Fig. 1,J,ITP,Patient_44,rep44,ELISA_CBC_run1,x=486.2333; y=81.7737,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,128,Supplementary Fig. 1,J,ITP,Patient_45,rep45,ELISA_CBC_run1,x=669.2252; y=58.1194,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,129,Supplementary Fig. 1,J,ITP,Patient_46,rep46,ELISA_CBC_run1,x=661.4755; y=34.1630,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,130,Supplementary Fig. 1,J,ITP,Patient_47,rep47,ELISA_CBC_run1,x=454.8959; y=56.9355,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Supplementary Fig.1,131,Supplementary Fig. 1,J,ITP,Patient_48,rep48,ELISA_CBC_run1,x=527.6763; y=41.6172,x: ng/mL (S100A8/A9); y: ×10^9/L (platelets),Supplementary Fig. 1J — Scatter of S100A8/A9 (x) vs Platelets (y); Raw_Value stores the pair as 'x=...; y=...'.
+Fig5,2,Fig5,A,Donor immunization — C57BL/6 Itgb3+/+,donor_mice,NA,schematic_v1,Platelets 1×10^8 per week × 6 (intraperitoneal or as per Methods),Platelets 1×10^8 per week × 6 (intraperitoneal or as per Methods),Fig.5A — Immunization to induce anti‑ITGB3 response in donors
+Fig5,3,Fig5,A,Autoantibody donors — C57BL/6 Itgb3−/−,donor_mice,NA,schematic_v1,Titer ≥1:3200; IgG ≥40%,Titer ≥1:3200; IgG ≥40%,Fig.5A — Donor selection threshold before spleen harvest
+Fig5,4,Fig5,A,Spleen cell harvest,pooled_spleen_cells,NA,schematic_v1,1000000,1000001,Fig.5A — Obtain spleen cells (1×10^6) for transfer
+Fig5,5,Fig5,A,Recipient conditioning — RAG1−/−,recipient_mice,NA,schematic_v1,350,351,Fig.5A — Pre‑conditioning radiation dose
+Fig5,6,Fig5,A,Adoptive transfer,recipient_mice,NA,schematic_v1,Tail‑vein injection of donor spleen cells,Tail‑vein injection of donor spleen cells,Fig.5A — Transfer route
+Fig5,7,Fig5,A,Monitoring,recipient_mice,NA,schematic_v1,Complete blood count daily,Complete blood count daily,Fig.5A — CBC schedule
+Fig5,8,Fig5,A,Endpoint trigger,recipient_mice,NA,schematic_v1,Low platelet count (threshold per Methods),Low platelet count (threshold per Methods),Fig.5A — Proceed to further experiments once thrombocytopenia is confirmed
+Fig5,9,Fig5,B,Radiation only,mouse_1,rep1_day-1,in_vivo_ITP_run1,1269,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,10,Fig5,B,Radiation only,mouse_2,rep2_day-1,in_vivo_ITP_run1,1301,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,11,Fig5,B,Radiation only,mouse_3,rep3_day-1,in_vivo_ITP_run1,1476,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,12,Fig5,B,Radiation only,mouse_4,rep4_day-1,in_vivo_ITP_run1,1330,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,13,Fig5,B,Radiation only,mouse_5,rep5_day-1,in_vivo_ITP_run1,1336,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,14,Fig5,B,Radiation only,mouse_1,rep1_day5,in_vivo_ITP_run1,1141,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,15,Fig5,B,Radiation only,mouse_2,rep2_day5,in_vivo_ITP_run1,964,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,16,Fig5,B,Radiation only,mouse_3,rep3_day5,in_vivo_ITP_run1,721,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,17,Fig5,B,Radiation only,mouse_4,rep4_day5,in_vivo_ITP_run1,803,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,18,Fig5,B,Radiation only,mouse_5,rep5_day5,in_vivo_ITP_run1,837,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,19,Fig5,B,Radiation only,mouse_1,rep1_day7,in_vivo_ITP_run1,760,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,20,Fig5,B,Radiation only,mouse_2,rep2_day7,in_vivo_ITP_run1,647,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,21,Fig5,B,Radiation only,mouse_3,rep3_day7,in_vivo_ITP_run1,652,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,22,Fig5,B,Radiation only,mouse_4,rep4_day7,in_vivo_ITP_run1,614,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,23,Fig5,B,Radiation only,mouse_5,rep5_day7,in_vivo_ITP_run1,527,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,24,Fig5,B,Radiation only,mouse_1,rep1_day9,in_vivo_ITP_run1,495,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,25,Fig5,B,Radiation only,mouse_2,rep2_day9,in_vivo_ITP_run1,368,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,26,Fig5,B,Radiation only,mouse_3,rep3_day9,in_vivo_ITP_run1,127,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,27,Fig5,B,Radiation only,mouse_4,rep4_day9,in_vivo_ITP_run1,388,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,28,Fig5,B,Radiation only,mouse_5,rep5_day9,in_vivo_ITP_run1,273,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,29,Fig5,B,Radiation only,mouse_1,rep1_day11,in_vivo_ITP_run1,613,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,30,Fig5,B,Radiation only,mouse_2,rep2_day11,in_vivo_ITP_run1,698,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,31,Fig5,B,Radiation only,mouse_3,rep3_day11,in_vivo_ITP_run1,617,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,32,Fig5,B,Radiation only,mouse_4,rep4_day11,in_vivo_ITP_run1,647,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,33,Fig5,B,Radiation only,mouse_5,rep5_day11,in_vivo_ITP_run1,657,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,34,Fig5,B,Radiation only,mouse_1,rep1_day13,in_vivo_ITP_run1,708,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,35,Fig5,B,Radiation only,mouse_2,rep2_day13,in_vivo_ITP_run1,1014,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,36,Fig5,B,Radiation only,mouse_3,rep3_day13,in_vivo_ITP_run1,931,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,37,Fig5,B,Radiation only,mouse_4,rep4_day13,in_vivo_ITP_run1,775,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,38,Fig5,B,Radiation only,mouse_5,rep5_day13,in_vivo_ITP_run1,1064,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,39,Fig5,B,Radiation only,mouse_1,rep1_day15,in_vivo_ITP_run1,1266,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,40,Fig5,B,Radiation only,mouse_2,rep2_day15,in_vivo_ITP_run1,1177,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,41,Fig5,B,Radiation only,mouse_3,rep3_day15,in_vivo_ITP_run1,1324,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,42,Fig5,B,Radiation only,mouse_4,rep4_day15,in_vivo_ITP_run1,1322,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,43,Fig5,B,Radiation only,mouse_5,rep5_day15,in_vivo_ITP_run1,1315,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,44,Fig5,B,Radiation only,mouse_1,rep1_day17,in_vivo_ITP_run1,1417,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,45,Fig5,B,Radiation only,mouse_2,rep2_day17,in_vivo_ITP_run1,1404,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,46,Fig5,B,Radiation only,mouse_3,rep3_day17,in_vivo_ITP_run1,1344,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,47,Fig5,B,Radiation only,mouse_4,rep4_day17,in_vivo_ITP_run1,1321,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,48,Fig5,B,Radiation only,mouse_5,rep5_day17,in_vivo_ITP_run1,1314,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,49,Fig5,B,ITP,mouse_1,rep1_day-1,in_vivo_ITP_run1,1259,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,50,Fig5,B,ITP,mouse_2,rep2_day-1,in_vivo_ITP_run1,1323,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,51,Fig5,B,ITP,mouse_3,rep3_day-1,in_vivo_ITP_run1,1185,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,52,Fig5,B,ITP,mouse_4,rep4_day-1,in_vivo_ITP_run1,1635,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,53,Fig5,B,ITP,mouse_5,rep5_day-1,in_vivo_ITP_run1,1509,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,54,Fig5,B,ITP,mouse_1,rep1_day5,in_vivo_ITP_run1,844,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,55,Fig5,B,ITP,mouse_2,rep2_day5,in_vivo_ITP_run1,912,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,56,Fig5,B,ITP,mouse_3,rep3_day5,in_vivo_ITP_run1,906,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,57,Fig5,B,ITP,mouse_4,rep4_day5,in_vivo_ITP_run1,1023,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,58,Fig5,B,ITP,mouse_5,rep5_day5,in_vivo_ITP_run1,942,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,59,Fig5,B,ITP,mouse_1,rep1_day7,in_vivo_ITP_run1,655,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,60,Fig5,B,ITP,mouse_2,rep2_day7,in_vivo_ITP_run1,626,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,61,Fig5,B,ITP,mouse_3,rep3_day7,in_vivo_ITP_run1,624,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,62,Fig5,B,ITP,mouse_4,rep4_day7,in_vivo_ITP_run1,771,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,63,Fig5,B,ITP,mouse_5,rep5_day7,in_vivo_ITP_run1,605,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,64,Fig5,B,ITP,mouse_1,rep1_day9,in_vivo_ITP_run1,497,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,65,Fig5,B,ITP,mouse_2,rep2_day9,in_vivo_ITP_run1,126,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,66,Fig5,B,ITP,mouse_3,rep3_day9,in_vivo_ITP_run1,384,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,67,Fig5,B,ITP,mouse_4,rep4_day9,in_vivo_ITP_run1,328,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,68,Fig5,B,ITP,mouse_5,rep5_day9,in_vivo_ITP_run1,340,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,69,Fig5,B,ITP,mouse_1,rep1_day11,in_vivo_ITP_run1,451,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,70,Fig5,B,ITP,mouse_2,rep2_day11,in_vivo_ITP_run1,359,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,71,Fig5,B,ITP,mouse_3,rep3_day11,in_vivo_ITP_run1,377,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,72,Fig5,B,ITP,mouse_4,rep4_day11,in_vivo_ITP_run1,305,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,73,Fig5,B,ITP,mouse_5,rep5_day11,in_vivo_ITP_run1,299,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,74,Fig5,B,ITP,mouse_1,rep1_day13,in_vivo_ITP_run1,459,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,75,Fig5,B,ITP,mouse_2,rep2_day13,in_vivo_ITP_run1,473,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,76,Fig5,B,ITP,mouse_3,rep3_day13,in_vivo_ITP_run1,436,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,77,Fig5,B,ITP,mouse_4,rep4_day13,in_vivo_ITP_run1,518,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,78,Fig5,B,ITP,mouse_5,rep5_day13,in_vivo_ITP_run1,625,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,79,Fig5,B,ITP,mouse_1,rep1_day15,in_vivo_ITP_run1,740,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,80,Fig5,B,ITP,mouse_2,rep2_day15,in_vivo_ITP_run1,514,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,81,Fig5,B,ITP,mouse_3,rep3_day15,in_vivo_ITP_run1,925,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,82,Fig5,B,ITP,mouse_4,rep4_day15,in_vivo_ITP_run1,713,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,83,Fig5,B,ITP,mouse_5,rep5_day15,in_vivo_ITP_run1,715,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,84,Fig5,B,ITP,mouse_1,rep1_day17,in_vivo_ITP_run1,1145,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,85,Fig5,B,ITP,mouse_2,rep2_day17,in_vivo_ITP_run1,947,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,86,Fig5,B,ITP,mouse_3,rep3_day17,in_vivo_ITP_run1,806,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,87,Fig5,B,ITP,mouse_4,rep4_day17,in_vivo_ITP_run1,1018,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,88,Fig5,B,ITP,mouse_5,rep5_day17,in_vivo_ITP_run1,970,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,89,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day-1,in_vivo_ITP_run1,1291,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,90,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day-1,in_vivo_ITP_run1,1329,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,91,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day-1,in_vivo_ITP_run1,1253,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,92,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day-1,in_vivo_ITP_run1,1355,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,93,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day-1,in_vivo_ITP_run1,1268,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,94,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day5,in_vivo_ITP_run1,946,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,95,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day5,in_vivo_ITP_run1,1053,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,96,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day5,in_vivo_ITP_run1,960,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,97,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day5,in_vivo_ITP_run1,854,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,98,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day5,in_vivo_ITP_run1,1060,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,99,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day7,in_vivo_ITP_run1,751,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,100,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day7,in_vivo_ITP_run1,702,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,101,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day7,in_vivo_ITP_run1,668,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,102,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day7,in_vivo_ITP_run1,572,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,103,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day7,in_vivo_ITP_run1,791,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,104,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day9,in_vivo_ITP_run1,286,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,105,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day9,in_vivo_ITP_run1,537,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,106,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day9,in_vivo_ITP_run1,478,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,107,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day9,in_vivo_ITP_run1,319,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,108,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day9,in_vivo_ITP_run1,248,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,109,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day11,in_vivo_ITP_run1,526,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,110,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day11,in_vivo_ITP_run1,643,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,111,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day11,in_vivo_ITP_run1,582,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,112,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day11,in_vivo_ITP_run1,569,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,113,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day11,in_vivo_ITP_run1,496,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,114,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day13,in_vivo_ITP_run1,807,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,115,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day13,in_vivo_ITP_run1,731,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,116,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day13,in_vivo_ITP_run1,641,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,117,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day13,in_vivo_ITP_run1,773,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,118,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day13,in_vivo_ITP_run1,905,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,119,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day15,in_vivo_ITP_run1,1036,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,120,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day15,in_vivo_ITP_run1,1214,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,121,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day15,in_vivo_ITP_run1,878,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,122,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day15,in_vivo_ITP_run1,1114,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,123,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day15,in_vivo_ITP_run1,1201,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,124,Fig5,B,ITP+Tasquinimod,mouse_1,rep1_day17,in_vivo_ITP_run1,1278,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,125,Fig5,B,ITP+Tasquinimod,mouse_2,rep2_day17,in_vivo_ITP_run1,1253,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,126,Fig5,B,ITP+Tasquinimod,mouse_3,rep3_day17,in_vivo_ITP_run1,1162,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,127,Fig5,B,ITP+Tasquinimod,mouse_4,rep4_day17,in_vivo_ITP_run1,1136,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,128,Fig5,B,ITP+Tasquinimod,mouse_5,rep5_day17,in_vivo_ITP_run1,1115,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,129,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day-1,in_vivo_ITP_run1,1322,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,130,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day-1,in_vivo_ITP_run1,1226,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,131,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day-1,in_vivo_ITP_run1,1267,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,132,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day-1,in_vivo_ITP_run1,1288,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,133,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day-1,in_vivo_ITP_run1,1477,PLT count (×10^3/µL),Fig.5B — Day=-1; individual mouse value
+Fig5,134,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day5,in_vivo_ITP_run1,788,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,135,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day5,in_vivo_ITP_run1,912,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,136,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day5,in_vivo_ITP_run1,890,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,137,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day5,in_vivo_ITP_run1,745,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,138,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day5,in_vivo_ITP_run1,870,PLT count (×10^3/µL),Fig.5B — Day=5; individual mouse value
+Fig5,139,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day7,in_vivo_ITP_run1,790,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,140,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day7,in_vivo_ITP_run1,668,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,141,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day7,in_vivo_ITP_run1,618,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,142,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day7,in_vivo_ITP_run1,561,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,143,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day7,in_vivo_ITP_run1,360,PLT count (×10^3/µL),Fig.5B — Day=7; individual mouse value
+Fig5,144,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day9,in_vivo_ITP_run1,402,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,145,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day9,in_vivo_ITP_run1,176,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,146,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day9,in_vivo_ITP_run1,368,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,147,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day9,in_vivo_ITP_run1,470,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,148,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day9,in_vivo_ITP_run1,178,PLT count (×10^3/µL),Fig.5B — Day=9; individual mouse value
+Fig5,149,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day11,in_vivo_ITP_run1,788,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,150,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day11,in_vivo_ITP_run1,668,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,151,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day11,in_vivo_ITP_run1,506,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,152,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day11,in_vivo_ITP_run1,513,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,153,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day11,in_vivo_ITP_run1,502,PLT count (×10^3/µL),Fig.5B — Day=11; individual mouse value
+Fig5,154,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day13,in_vivo_ITP_run1,840,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,155,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day13,in_vivo_ITP_run1,714,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,156,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day13,in_vivo_ITP_run1,1004,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,157,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day13,in_vivo_ITP_run1,1195,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,158,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day13,in_vivo_ITP_run1,738,PLT count (×10^3/µL),Fig.5B — Day=13; individual mouse value
+Fig5,159,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day15,in_vivo_ITP_run1,1339,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,160,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day15,in_vivo_ITP_run1,1336,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,161,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day15,in_vivo_ITP_run1,1265,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,162,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day15,in_vivo_ITP_run1,1048,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,163,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day15,in_vivo_ITP_run1,1192,PLT count (×10^3/µL),Fig.5B — Day=15; individual mouse value
+Fig5,164,Fig5,B,Radiation+Tasquinimod,mouse_1,rep1_day17,in_vivo_ITP_run1,1306,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,165,Fig5,B,Radiation+Tasquinimod,mouse_2,rep2_day17,in_vivo_ITP_run1,1410,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,166,Fig5,B,Radiation+Tasquinimod,mouse_3,rep3_day17,in_vivo_ITP_run1,1295,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,167,Fig5,B,Radiation+Tasquinimod,mouse_4,rep4_day17,in_vivo_ITP_run1,1461,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,168,Fig5,B,Radiation+Tasquinimod,mouse_5,rep5_day17,in_vivo_ITP_run1,1294,PLT count (×10^3/µL),Fig.5B — Day=17; individual mouse value
+Fig5,169,Fig5,C,Control,BM section (mouse),rep1,IF_run1,Visualization — representative immunofluorescence (DAPI/CD41); no numeric raw value in this panel,N/A,"Fig.5C — Scale bar 50 µm; CD41 marks megakaryocytes (magenta), nuclei= DAPI (blue)."
+Fig5,170,Fig5,C,Control + Tasquinimod,BM section (mouse),rep1,IF_run1,Visualization — representative immunofluorescence (DAPI/CD41); no numeric raw value in this panel,N/A,"Fig.5C — Scale bar 50 µm; CD41 marks megakaryocytes (magenta), nuclei= DAPI (blue)."
+Fig5,171,Fig5,C,ITP,BM section (mouse),rep1,IF_run1,Visualization — representative immunofluorescence (DAPI/CD41); no numeric raw value in this panel,N/A,"Fig.5C — Scale bar 50 µm; CD41 marks megakaryocytes (magenta), nuclei= DAPI (blue)."
+Fig5,172,Fig5,C,ITP + Tasquinimod,BM section (mouse),rep1,IF_run1,Visualization — representative immunofluorescence (DAPI/CD41); no numeric raw value in this panel,N/A,"Fig.5C — Scale bar 50 µm; CD41 marks megakaryocytes (magenta), nuclei= DAPI (blue)."
+Fig5,173,Fig5,D,Control — BM,BM section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=BM; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,174,Fig5,D,Control — Spleen,Spleen section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=Spleen; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,175,Fig5,D,Control + Tasquinimod — BM,BM section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=BM; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,176,Fig5,D,Control + Tasquinimod — Spleen,Spleen section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=Spleen; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,177,Fig5,D,ITP — BM,BM section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=BM; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,178,Fig5,D,ITP — Spleen,Spleen section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=Spleen; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,179,Fig5,D,ITP + Tasquinimod — BM,BM section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=BM; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,180,Fig5,D,ITP + Tasquinimod — Spleen,Spleen section (mouse),rep1,H&E_run1,Visualization — representative H&E micrograph; no numeric raw value in this panel,N/A,Fig.5D — Tissue=Spleen; stain=H&E; scale bar 50 µm; megakaryocytes indicated by arrows.
+Fig5,181,Fig5,E,Ctrl + DMSO,Field_1,rep1,IF_count_run1,58,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,182,Fig5,E,Ctrl + DMSO,Field_2,rep2,IF_count_run1,58,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,183,Fig5,E,Ctrl + DMSO,Field_3,rep3,IF_count_run1,62,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,184,Fig5,E,Ctrl + Tasquinimod,Field_1,rep1,IF_count_run1,59,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,185,Fig5,E,Ctrl + Tasquinimod,Field_2,rep2,IF_count_run1,59,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,186,Fig5,E,Ctrl + Tasquinimod,Field_3,rep3,IF_count_run1,65,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,187,Fig5,E,ITP + DMSO,Field_1,rep1,IF_count_run1,37,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,188,Fig5,E,ITP + DMSO,Field_2,rep2,IF_count_run1,27,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,189,Fig5,E,ITP + DMSO,Field_3,rep3,IF_count_run1,30,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,190,Fig5,E,ITP + Tasquinimod,Field_1,rep1,IF_count_run1,56,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,191,Fig5,E,ITP + Tasquinimod,Field_2,rep2,IF_count_run1,63,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,192,Fig5,E,ITP + Tasquinimod,Field_3,rep3,IF_count_run1,59,counts/field,"Fig.5E — MK counts per field from IF images; groups in order Ctrl + DMSO, Ctrl + Tasquinimod, ITP + DMSO, ITP + Tasquinimod; each row is one field."
+Fig5,193,Fig5,F,"Ctrl, Tasquinimod −",mouse_1,rep1,in_vivo_ITP_run1,5.85714285714,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,194,Fig5,F,"Ctrl, Tasquinimod −",mouse_2,rep2,in_vivo_ITP_run1,6.125,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,195,Fig5,F,"Ctrl, Tasquinimod −",mouse_3,rep3,in_vivo_ITP_run1,7.5,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,196,Fig5,F,"Ctrl, Tasquinimod +",mouse_1,rep1,in_vivo_ITP_run1,6.8,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,197,Fig5,F,"Ctrl, Tasquinimod +",mouse_2,rep2,in_vivo_ITP_run1,6.85714285714,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,198,Fig5,F,"Ctrl, Tasquinimod +",mouse_3,rep3,in_vivo_ITP_run1,8.75,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,199,Fig5,F,"ITP, Tasquinimod −",mouse_1,rep1,in_vivo_ITP_run1,0.314285714286,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,200,Fig5,F,"ITP, Tasquinimod −",mouse_2,rep2,in_vivo_ITP_run1,0.261904761905,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,201,Fig5,F,"ITP, Tasquinimod −",mouse_3,rep3,in_vivo_ITP_run1,0.279069767442,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,202,Fig5,F,"ITP, Tasquinimod +",mouse_1,rep1,in_vivo_ITP_run1,5.66666666667,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,203,Fig5,F,"ITP, Tasquinimod +",mouse_2,rep2,in_vivo_ITP_run1,7.33333333333,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,204,Fig5,F,"ITP, Tasquinimod +",mouse_3,rep3,in_vivo_ITP_run1,6.42857142857,Counts ratio (BM/Spleen),Fig.5F — MK counts ratio (BM/Spleen) in Ctrl vs ITP mice ± tasquinimod; individual mouse values.
+Fig5,205,Fig5,G,Ctrl + DMSO,Mouse_1,rep1,ELISA_run1,137.253,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,206,Fig5,G,Ctrl + DMSO,Mouse_2,rep2,ELISA_run1,144.8829,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,207,Fig5,G,Ctrl + DMSO,Mouse_3,rep3,ELISA_run1,186.2062,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,208,Fig5,G,Ctrl + DMSO,Mouse_4,rep4,ELISA_run1,151.8287,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,209,Fig5,G,Ctrl + DMSO,Mouse_5,rep5,ELISA_run1,153.1866,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,210,Fig5,G,Ctrl + DMSO,Mouse_6,rep6,ELISA_run1,189.818,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,211,Fig5,G,Ctrl + DMSO,Mouse_7,rep7,ELISA_run1,160.8472,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,212,Fig5,G,Ctrl + DMSO,Mouse_8,rep8,ELISA_run1,120.9771,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,213,Fig5,G,Ctrl + DMSO,Mouse_9,rep9,ELISA_run1,134.3337,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,214,Fig5,G,Ctrl + DMSO,Mouse_10,rep10,ELISA_run1,139.9052,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,215,Fig5,G,Ctrl + Tasquinimod,Mouse_1,rep1,ELISA_run1,159.2937,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,216,Fig5,G,Ctrl + Tasquinimod,Mouse_2,rep2,ELISA_run1,141.5762,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,217,Fig5,G,Ctrl + Tasquinimod,Mouse_3,rep3,ELISA_run1,142.4158,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,218,Fig5,G,Ctrl + Tasquinimod,Mouse_4,rep4,ELISA_run1,136.469,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,219,Fig5,G,Ctrl + Tasquinimod,Mouse_5,rep5,ELISA_run1,122.8053,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,220,Fig5,G,Ctrl + Tasquinimod,Mouse_6,rep6,ELISA_run1,170.8317,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,221,Fig5,G,Ctrl + Tasquinimod,Mouse_7,rep7,ELISA_run1,144.4059,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,222,Fig5,G,Ctrl + Tasquinimod,Mouse_8,rep8,ELISA_run1,93.8844,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,223,Fig5,G,Ctrl + Tasquinimod,Mouse_9,rep9,ELISA_run1,148.5778,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,224,Fig5,G,Ctrl + Tasquinimod,Mouse_10,rep10,ELISA_run1,124.5078,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,225,Fig5,G,ITP + DMSO,Mouse_1,rep1,ELISA_run1,181.062,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,226,Fig5,G,ITP + DMSO,Mouse_2,rep2,ELISA_run1,204.0929,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,227,Fig5,G,ITP + DMSO,Mouse_3,rep3,ELISA_run1,182.1953,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,228,Fig5,G,ITP + DMSO,Mouse_4,rep4,ELISA_run1,190.2471,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,229,Fig5,G,ITP + DMSO,Mouse_5,rep5,ELISA_run1,193.0614,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,230,Fig5,G,ITP + DMSO,Mouse_6,rep6,ELISA_run1,164.2906,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,231,Fig5,G,ITP + DMSO,Mouse_7,rep7,ELISA_run1,232.704,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,232,Fig5,G,ITP + DMSO,Mouse_8,rep8,ELISA_run1,214.1564,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,233,Fig5,G,ITP + DMSO,Mouse_9,rep9,ELISA_run1,179.1565,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,234,Fig5,G,ITP + DMSO,Mouse_10,rep10,ELISA_run1,243.9784,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,235,Fig5,G,ITP + Tasquinimod,Mouse_1,rep1,ELISA_run1,158.8043,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,236,Fig5,G,ITP + Tasquinimod,Mouse_2,rep2,ELISA_run1,140.6937,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,237,Fig5,G,ITP + Tasquinimod,Mouse_3,rep3,ELISA_run1,170.5677,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,238,Fig5,G,ITP + Tasquinimod,Mouse_4,rep4,ELISA_run1,170.1412,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,239,Fig5,G,ITP + Tasquinimod,Mouse_5,rep5,ELISA_run1,168.7217,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,240,Fig5,G,ITP + Tasquinimod,Mouse_6,rep6,ELISA_run1,165.3849,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,241,Fig5,G,ITP + Tasquinimod,Mouse_7,rep7,ELISA_run1,162.0033,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,242,Fig5,G,ITP + Tasquinimod,Mouse_8,rep8,ELISA_run1,146.546,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,243,Fig5,G,ITP + Tasquinimod,Mouse_9,rep9,ELISA_run1,140.4203,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,244,Fig5,G,ITP + Tasquinimod,Mouse_10,rep10,ELISA_run1,138.5502,ng/mL,Fig.5G — ELISA of plasma S100A8/A9; each row is one mouse; groups as mapped A–D.
+Fig5,245,Fig5,H,Ctrl + DMSO,Mouse_1,rep1,CBC_run1,7.321,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,246,Fig5,H,Ctrl + DMSO,Mouse_2,rep2,CBC_run1,10.787,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,247,Fig5,H,Ctrl + DMSO,Mouse_3,rep3,CBC_run1,9.712,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,248,Fig5,H,Ctrl + DMSO,Mouse_4,rep4,CBC_run1,8.605,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,249,Fig5,H,Ctrl + DMSO,Mouse_5,rep5,CBC_run1,9.256,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,250,Fig5,H,Ctrl + DMSO,Mouse_6,rep6,CBC_run1,8.924,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,251,Fig5,H,Ctrl + DMSO,Mouse_7,rep7,CBC_run1,10.377,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,252,Fig5,H,Ctrl + DMSO,Mouse_8,rep8,CBC_run1,9.87,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,253,Fig5,H,Ctrl + DMSO,Mouse_9,rep9,CBC_run1,9.403,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,254,Fig5,H,Ctrl + DMSO,Mouse_10,rep10,CBC_run1,10.219,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,255,Fig5,H,Ctrl + Tasquinimod,Mouse_1,rep1,CBC_run1,7.985,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,256,Fig5,H,Ctrl + Tasquinimod,Mouse_2,rep2,CBC_run1,10.12,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,257,Fig5,H,Ctrl + Tasquinimod,Mouse_3,rep3,CBC_run1,9.812,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,258,Fig5,H,Ctrl + Tasquinimod,Mouse_4,rep4,CBC_run1,10.752,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,259,Fig5,H,Ctrl + Tasquinimod,Mouse_5,rep5,CBC_run1,9.805,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,260,Fig5,H,Ctrl + Tasquinimod,Mouse_6,rep6,CBC_run1,9.833,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,261,Fig5,H,Ctrl + Tasquinimod,Mouse_7,rep7,CBC_run1,9.296,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,262,Fig5,H,Ctrl + Tasquinimod,Mouse_8,rep8,CBC_run1,10.369,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,263,Fig5,H,Ctrl + Tasquinimod,Mouse_9,rep9,CBC_run1,9.19,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,264,Fig5,H,Ctrl + Tasquinimod,Mouse_10,rep10,CBC_run1,8.004,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,265,Fig5,H,ITP + DMSO,Mouse_1,rep1,CBC_run1,10.755,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,266,Fig5,H,ITP + DMSO,Mouse_2,rep2,CBC_run1,10.838,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,267,Fig5,H,ITP + DMSO,Mouse_3,rep3,CBC_run1,11.826,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,268,Fig5,H,ITP + DMSO,Mouse_4,rep4,CBC_run1,10.453,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,269,Fig5,H,ITP + DMSO,Mouse_5,rep5,CBC_run1,10.658,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,270,Fig5,H,ITP + DMSO,Mouse_6,rep6,CBC_run1,9.955,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,271,Fig5,H,ITP + DMSO,Mouse_7,rep7,CBC_run1,10.047,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,272,Fig5,H,ITP + DMSO,Mouse_8,rep8,CBC_run1,9.821,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,273,Fig5,H,ITP + DMSO,Mouse_9,rep9,CBC_run1,10.38,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,274,Fig5,H,ITP + DMSO,Mouse_10,rep10,CBC_run1,10.042,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,275,Fig5,H,ITP + Tasquinimod,Mouse_1,rep1,CBC_run1,9.068,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,276,Fig5,H,ITP + Tasquinimod,Mouse_2,rep2,CBC_run1,9.297,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,277,Fig5,H,ITP + Tasquinimod,Mouse_3,rep3,CBC_run1,9.343,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,278,Fig5,H,ITP + Tasquinimod,Mouse_4,rep4,CBC_run1,9.75,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,279,Fig5,H,ITP + Tasquinimod,Mouse_5,rep5,CBC_run1,8.633,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,280,Fig5,H,ITP + Tasquinimod,Mouse_6,rep6,CBC_run1,10.701,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,281,Fig5,H,ITP + Tasquinimod,Mouse_7,rep7,CBC_run1,10.293,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,282,Fig5,H,ITP + Tasquinimod,Mouse_8,rep8,CBC_run1,7.663,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,283,Fig5,H,ITP + Tasquinimod,Mouse_9,rep9,CBC_run1,10.651,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,284,Fig5,H,ITP + Tasquinimod,Mouse_10,rep10,CBC_run1,10.633,10^3/μL,Fig.5H — Whole blood WBC (10^3/μL); each row is one mouse; groups as mapped A–D.
+Fig5,285,Fig5,I,Ctrl — Collagen 2 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,286,Fig5,I,ITP — Collagen 2 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,287,Fig5,I,Ctrl — Collagen 3 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,288,Fig5,I,ITP — Collagen 3 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,289,Fig5,I,Ctrl — Collagen 5 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,290,Fig5,I,ITP — Collagen 5 µg/mL,PRP trace (mouse),rep1,LTA_run1,Visualization — representative aggregation trace; no numeric raw value in this panel,N/A,Fig.5I — LTA; collagen 2 µg/mL; PRP; y=% light transmission; T=0–600 s.
+Fig5,291,Fig5,J,Ctrl + DMSO,Mouse_1,rep1,CBC_run1,14.519,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,292,Fig5,J,Ctrl + DMSO,Mouse_2,rep2,CBC_run1,15.51,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,293,Fig5,J,Ctrl + DMSO,Mouse_3,rep3,CBC_run1,15.147,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,294,Fig5,J,Ctrl + DMSO,Mouse_4,rep4,CBC_run1,13.464,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,295,Fig5,J,Ctrl + DMSO,Mouse_5,rep5,CBC_run1,14.756,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,296,Fig5,J,Ctrl + DMSO,Mouse_6,rep6,CBC_run1,13.734,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,297,Fig5,J,Ctrl + DMSO,Mouse_7,rep7,CBC_run1,13.299,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,298,Fig5,J,Ctrl + DMSO,Mouse_8,rep8,CBC_run1,12.756,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,299,Fig5,J,Ctrl + DMSO,Mouse_9,rep9,CBC_run1,12.672,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,300,Fig5,J,Ctrl + DMSO,Mouse_10,rep10,CBC_run1,13.359,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,301,Fig5,J,Ctrl + Tasquinimod,Mouse_1,rep1,CBC_run1,12.688,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,302,Fig5,J,Ctrl + Tasquinimod,Mouse_2,rep2,CBC_run1,13.557,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,303,Fig5,J,Ctrl + Tasquinimod,Mouse_3,rep3,CBC_run1,13.648,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,304,Fig5,J,Ctrl + Tasquinimod,Mouse_4,rep4,CBC_run1,12.812,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,305,Fig5,J,Ctrl + Tasquinimod,Mouse_5,rep5,CBC_run1,13.264,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,306,Fig5,J,Ctrl + Tasquinimod,Mouse_6,rep6,CBC_run1,14.214,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,307,Fig5,J,Ctrl + Tasquinimod,Mouse_7,rep7,CBC_run1,12.702,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,308,Fig5,J,Ctrl + Tasquinimod,Mouse_8,rep8,CBC_run1,14.267,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,309,Fig5,J,Ctrl + Tasquinimod,Mouse_9,rep9,CBC_run1,11.791,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,310,Fig5,J,Ctrl + Tasquinimod,Mouse_10,rep10,CBC_run1,11.019,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,311,Fig5,J,ITP + DMSO,Mouse_1,rep1,CBC_run1,13.581,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,312,Fig5,J,ITP + DMSO,Mouse_2,rep2,CBC_run1,13.356,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,313,Fig5,J,ITP + DMSO,Mouse_3,rep3,CBC_run1,11.344,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,314,Fig5,J,ITP + DMSO,Mouse_4,rep4,CBC_run1,14.91,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,315,Fig5,J,ITP + DMSO,Mouse_5,rep5,CBC_run1,15.081,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,316,Fig5,J,ITP + DMSO,Mouse_6,rep6,CBC_run1,12.75,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,317,Fig5,J,ITP + DMSO,Mouse_7,rep7,CBC_run1,11.604,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,318,Fig5,J,ITP + DMSO,Mouse_8,rep8,CBC_run1,15.55,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,319,Fig5,J,ITP + DMSO,Mouse_9,rep9,CBC_run1,13.018,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,320,Fig5,J,ITP + DMSO,Mouse_10,rep10,CBC_run1,16.399,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,321,Fig5,J,ITP + Tasquinimod,Mouse_1,rep1,CBC_run1,12.283,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,322,Fig5,J,ITP + Tasquinimod,Mouse_2,rep2,CBC_run1,9.87,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,323,Fig5,J,ITP + Tasquinimod,Mouse_3,rep3,CBC_run1,13.111,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,324,Fig5,J,ITP + Tasquinimod,Mouse_4,rep4,CBC_run1,14.56,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,325,Fig5,J,ITP + Tasquinimod,Mouse_5,rep5,CBC_run1,13.916,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,326,Fig5,J,ITP + Tasquinimod,Mouse_6,rep6,CBC_run1,14.034,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,327,Fig5,J,ITP + Tasquinimod,Mouse_7,rep7,CBC_run1,13.368,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,328,Fig5,J,ITP + Tasquinimod,Mouse_8,rep8,CBC_run1,13.882,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,329,Fig5,J,ITP + Tasquinimod,Mouse_9,rep9,CBC_run1,12.476,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,330,Fig5,J,ITP + Tasquinimod,Mouse_10,rep10,CBC_run1,14.07,g/dL,Fig.5J — Hemoglobin (g/dL); each row is one mouse; groups as mapped A–D.
+Fig5,331,Fig5,K,Ctrl + DMSO,Mouse_1,rep1,TailBleed_run1,93,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,332,Fig5,K,Ctrl + DMSO,Mouse_2,rep2,TailBleed_run1,100,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,333,Fig5,K,Ctrl + DMSO,Mouse_3,rep3,TailBleed_run1,138,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,334,Fig5,K,Ctrl + DMSO,Mouse_4,rep4,TailBleed_run1,106,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,335,Fig5,K,Ctrl + DMSO,Mouse_5,rep5,TailBleed_run1,108,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,336,Fig5,K,Ctrl + DMSO,Mouse_6,rep6,TailBleed_run1,141,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,337,Fig5,K,Ctrl + DMSO,Mouse_7,rep7,TailBleed_run1,115,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,338,Fig5,K,Ctrl + DMSO,Mouse_8,rep8,TailBleed_run1,78,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,339,Fig5,K,Ctrl + DMSO,Mouse_9,rep9,TailBleed_run1,91,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,340,Fig5,K,Ctrl + DMSO,Mouse_10,rep10,TailBleed_run1,96,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,341,Fig5,K,Ctrl + Tasquinimod,Mouse_1,rep1,TailBleed_run1,139,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,342,Fig5,K,Ctrl + Tasquinimod,Mouse_2,rep2,TailBleed_run1,117,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,343,Fig5,K,Ctrl + Tasquinimod,Mouse_3,rep3,TailBleed_run1,118,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,344,Fig5,K,Ctrl + Tasquinimod,Mouse_4,rep4,TailBleed_run1,111,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,345,Fig5,K,Ctrl + Tasquinimod,Mouse_5,rep5,TailBleed_run1,94,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,346,Fig5,K,Ctrl + Tasquinimod,Mouse_6,rep6,TailBleed_run1,153,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,347,Fig5,K,Ctrl + Tasquinimod,Mouse_7,rep7,TailBleed_run1,120,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,348,Fig5,K,Ctrl + Tasquinimod,Mouse_8,rep8,TailBleed_run1,59,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,349,Fig5,K,Ctrl + Tasquinimod,Mouse_9,rep9,TailBleed_run1,126,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,350,Fig5,K,Ctrl + Tasquinimod,Mouse_10,rep10,TailBleed_run1,96,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,351,Fig5,K,ITP + DMSO,Mouse_1,rep1,TailBleed_run1,147,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,352,Fig5,K,ITP + DMSO,Mouse_2,rep2,TailBleed_run1,173,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,353,Fig5,K,ITP + DMSO,Mouse_3,rep3,TailBleed_run1,148,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,354,Fig5,K,ITP + DMSO,Mouse_4,rep4,TailBleed_run1,157,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,355,Fig5,K,ITP + DMSO,Mouse_5,rep5,TailBleed_run1,161,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,356,Fig5,K,ITP + DMSO,Mouse_6,rep6,TailBleed_run1,128,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,357,Fig5,K,ITP + DMSO,Mouse_7,rep7,TailBleed_run1,206,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,358,Fig5,K,ITP + DMSO,Mouse_8,rep8,TailBleed_run1,185,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,359,Fig5,K,ITP + DMSO,Mouse_9,rep9,TailBleed_run1,145,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,360,Fig5,K,ITP + DMSO,Mouse_10,rep10,TailBleed_run1,219,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,361,Fig5,K,ITP + Tasquinimod,Mouse_1,rep1,TailBleed_run1,123,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,362,Fig5,K,ITP + Tasquinimod,Mouse_2,rep2,TailBleed_run1,105,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,363,Fig5,K,ITP + Tasquinimod,Mouse_3,rep3,TailBleed_run1,134,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,364,Fig5,K,ITP + Tasquinimod,Mouse_4,rep4,TailBleed_run1,134,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,365,Fig5,K,ITP + Tasquinimod,Mouse_5,rep5,TailBleed_run1,133,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,366,Fig5,K,ITP + Tasquinimod,Mouse_6,rep6,TailBleed_run1,129,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,367,Fig5,K,ITP + Tasquinimod,Mouse_7,rep7,TailBleed_run1,126,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,368,Fig5,K,ITP + Tasquinimod,Mouse_8,rep8,TailBleed_run1,110,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,369,Fig5,K,ITP + Tasquinimod,Mouse_9,rep9,TailBleed_run1,104,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,370,Fig5,K,ITP + Tasquinimod,Mouse_10,rep10,TailBleed_run1,102,sec,Fig.5K — Tail bleeding time (sec); each row is one mouse; groups as mapped A–D.
+Fig5,371,Fig5,L,ITP + DMSO,BM scRNA-seq embedding (pooled donors),rep1,scRNAseq_run1,Visualization — UMAP embedding; no numeric raw value in this panel,N/A,Fig.5L — UMAP of BM scRNA-seq; condition=ITP + DMSO; clusters labeled on plot.
+Fig5,372,Fig5,L,ITP + Tasquinimod,BM scRNA-seq embedding (pooled donors),rep1,scRNAseq_run1,Visualization — UMAP embedding; no numeric raw value in this panel,N/A,Fig.5L — UMAP of BM scRNA-seq; condition=ITP + Tasquinimod; clusters labeled on plot.
+Fig5,373,Fig5,M,ITP + DMSO,BM scRNA-seq (pooled),rep1,scRNAseq_run1,0.75,%,"Fig.5M — Megakaryocytes (% of all BM cells), condition=ITP + DMSO; pooled estimate."
+Fig5,374,Fig5,M,ITP + Tasquinimod,BM scRNA-seq (pooled),rep1,scRNAseq_run1,1.07,%,"Fig.5M — Megakaryocytes (% of all BM cells), condition=ITP + Tasquinimod; pooled estimate."
+Fig5,375,Fig5,N,ITP + DMSO vs ITP + Tasquinimod,BM scRNA-seq ranked gene list (pooled/pseudobulk),rep1,GSEA_run1,Visualization — enrichment plot for BIOCARTA MAPK PATHWAY; no numeric raw value in this panel,N/A,Fig.5N — GSEA enrichment plot; gene set=BIOCARTA MAPK PATHWAY; NES=-1.30; P=0.0065; running ES and rank positions shown.
